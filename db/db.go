@@ -24,10 +24,10 @@ func ConnectDatabase() {
 
     database, err := gorm.Open(postgres.Open(dsn), &gorm.Config{})
     if err != nil {
-        panic("❌ Failed to connect to database!")
+        panic("Failed to connect to database!")
     }
 
 	DB = database
 
-    fmt.Println("✅ Connected to PostgreSQL successfully!")
+    fmt.Println("Connected to PostgreSQL successfully!")
 }
